@@ -36,7 +36,7 @@ _No recent contributions to other repos found._
 - ⭐ [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) (7.7k ★)
 - ⭐ [**narrowstacks/deep-field**](https://github.com/narrowstacks/deep-field) (3 ★) — Deep Field puts a moving space scene behind your windows: a lensed black hole, a spiral galaxy, an aurora seen from orbit, 19 scenes in all. Each one starts fr…
 - ⭐ [**MrMicky-FR/WorldEditSelectionVisualizer**](https://github.com/MrMicky-FR/WorldEditSelectionVisualizer) (71 ★) — Visualize your WorldEdit selection with particles and without any mod.
-- ⭐ [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) (16.2k ★) — Agent harness for learning difficult things.
+- ⭐ [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) (16.7k ★) — Agent harness for learning difficult things.
 - ⭐ [**PawDelta/brindle**](https://github.com/PawDelta/brindle) (4 ★) — Run coding agents in parallel, each on its own git branch, with a supervisor that delegates, reviews, and merges
 <!--END_SECTION:recently-starred-->
 
