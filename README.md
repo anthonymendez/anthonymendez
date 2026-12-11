@@ -33,7 +33,7 @@ _No recent contributions to other repos found._
 ### 🌟 Recently Starred
 
 <!--START_SECTION:recently-starred-->
-- ⭐ [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) (7.9k ★)
+- ⭐ [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) (8.0k ★)
 - ⭐ [**narrowstacks/deep-field**](https://github.com/narrowstacks/deep-field) (4 ★) — Deep Field puts a moving space scene behind your windows: a lensed black hole, a spiral galaxy, an aurora seen from orbit, 19 scenes in all. Each one starts fr…
 - ⭐ [**MrMicky-FR/WorldEditSelectionVisualizer**](https://github.com/MrMicky-FR/WorldEditSelectionVisualizer) (71 ★) — Visualize your WorldEdit selection with particles and without any mod.
 - ⭐ [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) (17.4k ★) — Agent harness for learning difficult things.
