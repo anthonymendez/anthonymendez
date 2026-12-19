@@ -33,7 +33,7 @@ _No recent contributions to other repos found._
 ### 🌟 Recently Starred
 
 <!--START_SECTION:recently-starred-->
-- ⭐ [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) (9.4k ★) — Clean-room Rust Linux kernel driver for NVIDIA GPUs \(Maxwell through Blackwell\) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
+- ⭐ [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) (9.5k ★) — Clean-room Rust Linux kernel driver for NVIDIA GPUs \(Maxwell through Blackwell\) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - ⭐ [**narrowstacks/deep-field**](https://github.com/narrowstacks/deep-field) (4 ★) — Deep Field puts a moving space scene behind your windows: a lensed black hole, a spiral galaxy, an aurora seen from orbit, all drawn with dithered blocky pixel…
 - ⭐ [**MrMicky-FR/WorldEditSelectionVisualizer**](https://github.com/MrMicky-FR/WorldEditSelectionVisualizer) (71 ★) — Visualize your WorldEdit selection with particles and without any mod.
 - ⭐ [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) (18.4k ★) — Agent harness for learning difficult things.
